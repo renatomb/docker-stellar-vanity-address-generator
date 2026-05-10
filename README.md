@@ -42,3 +42,10 @@ MIT (herdada do projeto original).
 
 Renato Monteiro Batista
 [docker-stellar-vanity-address-generator](https://github.com/renatomb/docker-stellar-vanity-address-generator)
+
+## Donate
+
+Gostou desse projeto? Considere fazer uma doação para a carteira: 
+```
+GBPCBMXN2WGFKL2P4CQFFJPLXVSNV43NL2MXEQCKUK2WBEWQ6MRENATO
+```
